@@ -12,6 +12,3 @@ except ZeroDivisionError:
 # se nao der erro executar else
 else:
     print(f'Media por funcionario: {media_por_funcionario:.2f}')
-finally: 
-#executado com erro ou nao o finally sempre vai executar.
-    print('Programa encerrado.')
